@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="card">
+        <h2>Selamat Datang, {{ name }}!</h2>
+        <a href="{{ url_for('login') }}"><button type="button">Kembali ke Login</button></a>
+    </div>
+</body>
+</html>
